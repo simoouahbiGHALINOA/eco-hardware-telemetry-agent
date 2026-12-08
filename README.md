@@ -1,5 +1,7 @@
-# Oleksii Holub
+# ECO-SYS Hardware Telemetry Agent
 
-![ Oleksii Holub ](https://github.com/Tyrrrz.png?size=200)
+**Domain:** Firmware, operating systems, and binaries
 
-GitHub profile: https://github.com/Tyrrrz
+**Project concept:** Improve inventory, validation, integrity checks, diagnostics, and lifecycle management for system artifacts.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
