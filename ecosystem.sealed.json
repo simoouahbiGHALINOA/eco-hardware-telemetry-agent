@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-hardware-telemetry-agent",
+  "iv": "Cx3mH7fDUU9uYaRp",
+  "authTag": "dslOdj901CM8WvwgTWzYEA",
+  "ciphertext": "s6Tx7T3Bvjr3kx8nQymxRhaCaa0haadXSwJxa2oHqtKNIHWCp6jpPJG7pyhl_nrx_YAKCEr1W7n4QFNjgoKr1FrDHppt0WZMb8rqJuhsvY-iRo8-eTDWrCLUVkfvYlu112y-O4PkMZOMS8xOuhNeHZtKLevhxxo5oT7SkWXfokw4bOLnKMk0YCgJQsmYJFHUn2TUFdvYC7YUdSHfnsabaBgaP8ElPGy-ORLdEe5Al9ZB4nUrIvEWZtfUiPxHZL7jrmSMFSyN9t9990U7XlTnPUTiaV5PwcMS4_AtyAz3pAYPwJGho_9SfUjErx-XORbo-XRRGtYdRcuWMBQh9gVgydqDuQ9ljFehfbdZdx3CHiDUkuyszwVrP8s7gHm8K2Ihhr7Z7Nva5XrTCLBNoQ0RztkdVt52Z4GTFZ0sVBvaLvzHmSKUYErMbbgsH4b03O4thW7CtUd-SZ8Wy43YEr4osREJWurVhfr2x--A34mx0E-VdEft8vrKv0L_2-Yq8CmIaAF4cSJidaxtkeUZD0j9D_mabc8zC75fqCq8ScDJku1YcTFRAEd9DIrh8JXlEXXyaxy_-o-_QEixW3rxNN3U8xfJcc0B4t1UzFyYzTdSEVcM-n-e7oJtaQva62R8yP8LcCaVzrmDHXt2_4cerADKCbhojdq2J2xN7MMgK-73D6UzRQZAkebrHIQHLX5ymP42W3LBPw7rYbzqEPCHRJNVJ0fVK3Vv2wV7Hwno4Zo31Z0_mMEiWkxNKpIxWSQktaNlkfQZG_pMfCn_2w",
+  "encryptedAt": "2026-12-11T07:59:22.703Z"
+}
